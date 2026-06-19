@@ -1,2 +1,32 @@
-# SimpleCalculator
-This is Simple Calculator which gives the addition subtraction multiplication and division of the given numbers
+### \# Simple Calculator
+
+
+
+###### &#x20;A basic calculator project developed using Java.
+
+###### &#x20;
+
+##### \## Features
+
+
+
+###### \- Addition 
+
+###### \- Subtraction 
+
+###### \- Multiplication 
+
+###### \- Division 
+
+
+
+##### \## Tools Used
+
+
+
+###### \-Java 
+
+###### \-Git 
+
+###### \-GitHub
+
